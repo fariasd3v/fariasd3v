@@ -26,7 +26,7 @@
 
 ###
 
-<p align="left">Me chamo Thales, sou um estudante de Análise e Desenvolvimento de Sistemas pela Universidade Católica do Salvador<br><br>- 🔭Atualmente estou desenvolvendo um projeto de conclusao de curso!<br>- 📚 Neste momento, estou aprendendo Typescript,Angular e iniciando Java!<br>- ⚡ No meu tempo livre gosto de ler sobre linguagens e ter tempo de qualidade com a amada!</p>
+<p align="left">Me chamo Thales <br>- 🔭Atualmente estou desenvolvendo um projeto de conclusao de curso!<br>- 📚 Neste momento, estou aprendendo Typescript,Angular e iniciando Java!<br>- ⚡ No meu tempo livre gosto de ler sobre linguagens e ter tempo de qualidade com a amada!</p>
 
 ###
 
